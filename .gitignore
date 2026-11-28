@@ -1,0 +1,6 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+train.csv
+test.csv
+gender_submission.csv
